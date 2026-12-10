@@ -1,4 +1,4 @@
-# Hi there, I'm Nikhil Vaishnav! 👋
+Nikhil Vaishnav! 
 
 ### Web Developer | AI Enthusiast | Ex UI/UX Intern | 3rd Year CSE @ JIET Jodhpur
 
